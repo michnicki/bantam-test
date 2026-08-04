@@ -13,7 +13,7 @@ A **flock** dispatches many pigeons in one request. Instead of firing 5,000 sepa
 
 Each pigeon inside a flock counts as its own request against your per-minute
 ceiling, so a 5,000-pigeon flock consumes 5,000 requests of headroom. Size your
-batches against your plan limit before dispatching.
+batches against your plan limit before dispatching. See your plan ceiling in the dashboard.
 
 ## Send a flock
 
