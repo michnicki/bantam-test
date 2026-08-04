@@ -1,13 +1,19 @@
 ---
 title: Flocks & Fleets
-description: Send up to 500 pigeons in a single batch with POST /flocks, and handle partial failures gracefully.
+description: Send up to 5,000 pigeons in a single batch with POST /flocks, and handle partial failures gracefully.
 icon: layers
 sidebar_position: 4
 ---
 
 # Flocks & Fleets
 
-A **flock** dispatches many pigeons in one request. Instead of firing 500 separate `POST /pigeons` calls, you send a single `POST /flocks` with an array of up to 500 dispatches. Pigeon Post fans them out across your aviaries, returns a flock object (`flk_…`), and tells you exactly which birds took off and which did not.
+A **flock** dispatches many pigeons in one request. Instead of firing 5,000 separate `POST /pigeons` calls, you send a single `POST /flocks` with an array of up to 5,000 dispatches. Pigeon Post fans them out across your aviaries, returns a flock object (`flk_…`), and tells you exactly which birds took off and which did not.
+
+## Rate limit accounting
+
+Each pigeon inside a flock counts as its own request against your per-minute
+ceiling, so a 5,000-pigeon flock consumes 5,000 requests of headroom. Size your
+batches against your plan limit before dispatching.
 
 ## Send a flock
 
