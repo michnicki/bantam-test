@@ -58,3 +58,5 @@ in `specs/`, all configured through `bantam.config.json`.
 
 The Pigeon Post product is entirely fictional. Any resemblance to a real bird is
 coincidental.
+
+<!-- Codra live-UAT probe: v1.5 outbound-webhook delivery test, 2026-08-05 -->
